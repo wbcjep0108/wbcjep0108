@@ -36,9 +36,9 @@
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="50" alt="MySQL" title="MySQL"/>
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="50" alt="PostgreSQL" title="PostgreSQL"/>
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" width="50" alt="Microsoft SQL Server" title="Microsoft SQL Server"/>
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="50" alt="MongoDB" title="MongoDB"/>
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" width="50" alt="Redis" title="Redis"/>
     <img src="https://cdn.simpleicons.org/firebase" width="50" alt="Firebase" title="Firebase"/>
-
   </p>
 
   <h3>Development Tools & Platforms</h3>
@@ -52,7 +52,6 @@
     <img src="https://cdn.simpleicons.org/brevo" width="50" alt="Brevo" title="Brevo"/>
     <img src="https://cdn.simpleicons.org/cloudflare" width="50" alt="Cloudflare" title="Cloudflare"/>
     <img src="https://cdn.simpleicons.org/cloudinary" width="50" alt="Cloudinary" title="Cloudinary"/>
-    
   </p>
 
   <h3>AI-Powered IDEs & Coding Tools</h3>
@@ -61,6 +60,8 @@
     <img src="https://cdn.simpleicons.org/cursor" width="50" alt="Cursor" title="Cursor"/>
     <img src="https://www.google.com/s2/favicons?sz=128&domain_url=https%3A%2F%2Fkiro.dev" width="50" alt="Kiro" title="Kiro"/>
   </p>
+
+</div>
 
 
 </div>
