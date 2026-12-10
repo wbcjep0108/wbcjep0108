@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/batman.gif" alt="Animated Batman banner" width="100%" />
+</p>
+
 <h3 align="center">BSIT - MWA Student | Full-Stack Developer | NU Manila</h3>
 
 ---
