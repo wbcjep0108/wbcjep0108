@@ -14,13 +14,13 @@
 
 <div align="center">
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech-stack-circuits/languages-frameworks-dark.svg"/><img src="assets/tech-stack-circuits/languages-frameworks.svg" alt="Languages &amp; Frameworks: HTML5, CSS3, JavaScript, TypeScript, PHP, Java, Python, Dart, React, Node.js, Tailwind CSS, Flutter"/></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech-stack-circuits/languages-frameworks-smooth-v2-dark.svg"/><img src="assets/tech-stack-circuits/languages-frameworks-smooth-v2.svg" alt="Languages &amp; Frameworks: HTML5, CSS3, JavaScript, TypeScript, PHP, Java, Python, Dart, React, Node.js, Tailwind CSS, Flutter"/></picture></p>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech-stack-circuits/databases-dark.svg"/><img src="assets/tech-stack-circuits/databases.svg" alt="Databases: MySQL, PostgreSQL, Microsoft SQL Server, MongoDB, Redis, Firebase"/></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech-stack-circuits/databases-smooth-v2-dark.svg"/><img src="assets/tech-stack-circuits/databases-smooth-v2.svg" alt="Databases: MySQL, PostgreSQL, Microsoft SQL Server, MongoDB, Redis, Firebase"/></picture></p>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech-stack-circuits/development-tools-dark.svg"/><img src="assets/tech-stack-circuits/development-tools.svg" alt="Development Tools &amp; Platforms: VS Code, IntelliJ IDEA, Android Studio, Git, Vercel, Resend, Brevo, Cloudflare, Cloudinary"/></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech-stack-circuits/development-tools-smooth-v2-dark.svg"/><img src="assets/tech-stack-circuits/development-tools-smooth-v2.svg" alt="Development Tools &amp; Platforms: VS Code, IntelliJ IDEA, Android Studio, Git, Vercel, Resend, Brevo, Cloudflare, Cloudinary"/></picture></p>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech-stack-circuits/ai-tools-dark.svg"/><img src="assets/tech-stack-circuits/ai-tools.svg" alt="AI-Powered IDEs &amp; Coding Tools: Antigravity, Cursor, Kiro"/></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech-stack-circuits/ai-tools-smooth-v2-dark.svg"/><img src="assets/tech-stack-circuits/ai-tools-smooth-v2.svg" alt="AI-Powered IDEs &amp; Coding Tools: Antigravity, Cursor, Kiro"/></picture></p>
 
 </div>
 
