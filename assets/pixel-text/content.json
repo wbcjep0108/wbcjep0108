@@ -84,14 +84,16 @@
     "size": 12
   },
   {
-    "slug": "about-profile",
+    "slug": "about-portrait",
     "text": "I’m Wilhem Bruce Cuevas, a Bachelor of Science in Information Technology, Major in Mobile and Web Applications student, at National University Manila. I enjoy transforming practical ideas into polished web and mobile applications using modern technologies. With every project, I aim to strengthen my skills, solve meaningful problems that can actually help many people, and grow into a professional full-stack developer.",
     "emphasis": "Wilhem Bruce Cuevas",
     "kind": "about",
     "font": "Press Start 2P",
     "size": 12,
-    "portrait": "batman-ascii.txt",
+    "portrait": "assets/batman-about.png",
     "portraitLight": "#000000",
-    "portraitDark": "#ffffff"
+    "portraitDark": "#ffffff",
+    "desktopImageWidth": 280,
+    "desktopColumnGap": 32
   }
 ]
