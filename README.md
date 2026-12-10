@@ -2,17 +2,15 @@
   <img src="assets/batman1.gif" alt="Animated Batman banner" width="70%" />
 </p>
 
-<h1 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pixel-text/name-dark.svg"/><img src="assets/pixel-text/name.svg" alt="WILHEM BRUCE CUEVAS"/></picture></h1>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pixel-text/name-dark.svg"/><img src="assets/pixel-text/name.svg" alt="WILHEM BRUCE CUEVAS"/></picture></p>
 <h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pixel-text/subtitle-dark.svg"/><img src="assets/pixel-text/subtitle.svg" alt="BSIT - MWA Student | Full-Stack Developer | NU Manila"/></picture></h3>
 
----
 
-<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pixel-text/about-me-dark.svg"/><img src="assets/pixel-text/about-me.svg" alt="About Me"/></picture></h2>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pixel-text/about-me-dark.svg"/><img src="assets/pixel-text/about-me.svg" alt="About Me"/></picture></p>
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pixel-text/about-portrait-dark.svg"/><img src="assets/pixel-text/about-portrait.svg" alt="I’m Wilhem Bruce Cuevas, a Bachelor of Science in Information Technology, Major in Mobile and Web Applications student, at National University Manila. I enjoy transforming practical ideas into polished web and mobile applications using modern technologies. With every project, I aim to strengthen my skills, solve meaningful problems that can actually help many people, and grow into a professional full-stack developer."/></picture></p>
 
----
-<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pixel-text/tech-stack-dark.svg"/><img src="assets/pixel-text/tech-stack.svg" alt="Tech Stack"/></picture></h2>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pixel-text/tech-stack-dark.svg"/><img src="assets/pixel-text/tech-stack.svg" alt="Tech Stack"/></picture></p>
 
 <div align="center">
 
@@ -67,9 +65,8 @@
 
 </div>
 
----
 
-<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pixel-text/working-on-dark.svg"/><img src="assets/pixel-text/working-on.svg" alt="What I'm Working On"/></picture></h2>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pixel-text/working-on-dark.svg"/><img src="assets/pixel-text/working-on.svg" alt="What I'm Working On"/></picture></p>
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pixel-text/body-6-dark.svg"/><img src="assets/pixel-text/body-6.svg" alt="Building web and mobile applications"/></picture></p>
 
