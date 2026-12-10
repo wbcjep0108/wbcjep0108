@@ -2,19 +2,19 @@
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/batman-logo/batman-ascii-dark.svg"/><img src="assets/batman-logo/batman-ascii.svg" alt="Animated ASCII Batman logo" width="70%"/></picture>
 </p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pixel-text/name-dark.svg"/><img src="assets/pixel-text/name.svg" alt="WILHEM BRUCE CUEVAS"/></picture></p>
-<h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pixel-text/subtitle-dark.svg"/><img src="assets/pixel-text/subtitle.svg" alt="BSIT - MWA Student | Full-Stack Developer | NU Manila"/></picture></h3>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/batman-text/name-dark.svg"/><img src="assets/batman-text/name.svg" alt="WILHEM BRUCE CUEVAS"/></picture></p>
+<h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/batman-text/subtitle-dark.svg"/><img src="assets/batman-text/subtitle.svg" alt="BSIT - MWA Student | Full-Stack Developer | NU Manila"/></picture></h3>
 
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pixel-text/about-me-dark.svg"/><img src="assets/pixel-text/about-me.svg" alt="About Me"/></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/batman-text/about-me-dark.svg"/><img src="assets/batman-text/about-me.svg" alt="About Me"/></picture></p>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pixel-text/about-rain-dark.svg"/><img src="assets/pixel-text/about-rain.svg" alt="I’m Wilhem Bruce Cuevas, a Bachelor of Science in Information Technology, Major in Mobile and Web Applications student, at National University Manila. I enjoy transforming practical ideas into polished web and mobile applications using modern technologies. With every project, I aim to strengthen my skills, solve meaningful problems that can actually help many people, and grow into a professional full-stack developer."/></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/batman-text/about-rain-dark.svg"/><img src="assets/batman-text/about-rain.svg" alt="I’m Wilhem Bruce Cuevas, a Bachelor of Science in Information Technology, Major in Mobile and Web Applications student, at National University Manila. I enjoy transforming practical ideas into polished web and mobile applications using modern technologies. With every project, I aim to strengthen my skills, solve meaningful problems that can actually help many people, and grow into a professional full-stack developer."/></picture></p>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pixel-text/tech-stack-dark.svg"/><img src="assets/pixel-text/tech-stack.svg" alt="Tech Stack"/></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/batman-text/tech-stack-dark.svg"/><img src="assets/batman-text/tech-stack.svg" alt="Tech Stack"/></picture></p>
 
 <div align="center">
 
-  <h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pixel-text/languages-frameworks-dark.svg"/><img src="assets/pixel-text/languages-frameworks.svg" alt="Languages &amp; Frameworks"/></picture></h3>
+  <h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/batman-text/languages-frameworks-dark.svg"/><img src="assets/batman-text/languages-frameworks.svg" alt="Languages &amp; Frameworks"/></picture></h3>
   <p>
     <img src="assets/pixel-icons/html5.svg" width="64" height="64" alt="HTML5" title="HTML5"/>
     <img src="assets/pixel-icons/css3.svg" width="64" height="64" alt="CSS3" title="CSS3"/>
@@ -30,7 +30,7 @@
     <img src="assets/pixel-icons/flutter.svg" width="64" height="64" alt="Flutter" title="Flutter"/>
   </p>
 
-  <h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pixel-text/databases-dark.svg"/><img src="assets/pixel-text/databases.svg" alt="Databases"/></picture></h3>
+  <h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/batman-text/databases-dark.svg"/><img src="assets/batman-text/databases.svg" alt="Databases"/></picture></h3>
   <p>
     <img src="assets/pixel-icons/mysql.svg" width="64" height="64" alt="MySQL" title="MySQL"/>
     <img src="assets/pixel-icons/postgresql.svg" width="64" height="64" alt="PostgreSQL" title="PostgreSQL"/>
@@ -40,7 +40,7 @@
     <img src="assets/pixel-icons/firebase.svg" width="64" height="64" alt="Firebase" title="Firebase"/>
   </p>
 
-  <h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pixel-text/development-tools-dark.svg"/><img src="assets/pixel-text/development-tools.svg" alt="Development Tools &amp; Platforms"/></picture></h3>
+  <h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/batman-text/development-tools-dark.svg"/><img src="assets/batman-text/development-tools.svg" alt="Development Tools &amp; Platforms"/></picture></h3>
   <p>
     <img src="assets/pixel-icons/vs-code.svg" width="64" height="64" alt="VS Code" title="VS Code"/>
     <img src="assets/pixel-icons/intellij-idea.svg" width="64" height="64" alt="IntelliJ IDEA" title="IntelliJ IDEA"/>
@@ -53,7 +53,7 @@
     <img src="assets/pixel-icons/cloudinary.svg" width="64" height="64" alt="Cloudinary" title="Cloudinary"/>
   </p>
 
-  <h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pixel-text/ai-tools-dark.svg"/><img src="assets/pixel-text/ai-tools.svg" alt="AI-Powered IDEs &amp; Coding Tools"/></picture></h3>
+  <h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/batman-text/ai-tools-dark.svg"/><img src="assets/batman-text/ai-tools.svg" alt="AI-Powered IDEs &amp; Coding Tools"/></picture></h3>
   <p>
     <img src="assets/pixel-icons/antigravity.svg" width="64" height="64" alt="Antigravity" title="Antigravity"/>
     <picture><source media="(prefers-color-scheme: dark)" srcset="assets/pixel-icons/cursor-dark.svg"/><img src="assets/pixel-icons/cursor.svg" width="64" height="64" alt="Cursor" title="Cursor"/></picture>
@@ -66,10 +66,10 @@
 </div>
 
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pixel-text/working-on-dark.svg"/><img src="assets/pixel-text/working-on.svg" alt="What I'm Working On"/></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/batman-text/working-on-dark.svg"/><img src="assets/batman-text/working-on.svg" alt="What I'm Working On"/></picture></p>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pixel-text/body-6-dark.svg"/><img src="assets/pixel-text/body-6.svg" alt="Building web and mobile applications"/></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/batman-text/body-6-dark.svg"/><img src="assets/batman-text/body-6.svg" alt="Building web and mobile applications"/></picture></p>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pixel-text/body-7-dark.svg"/><img src="assets/pixel-text/body-7.svg" alt="Designing databases and integrating them into applications"/></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/batman-text/body-7-dark.svg"/><img src="assets/batman-text/body-7.svg" alt="Designing databases and integrating them into applications"/></picture></p>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pixel-text/body-8-dark.svg"/><img src="assets/pixel-text/body-8.svg" alt="Improving my debugging skills—one bug at a time"/></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/batman-text/body-8-dark.svg"/><img src="assets/batman-text/body-8.svg" alt="Improving my debugging skills—one bug at a time"/></picture></p>

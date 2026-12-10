@@ -1,0 +1,101 @@
+[
+  {
+    "slug": "name",
+    "text": "WILHEM BRUCE CUEVAS",
+    "kind": "name",
+    "font": "Batman reference lettering",
+    "size": 32
+  },
+  {
+    "slug": "subtitle",
+    "text": "BSIT - MWA Student | Full-Stack Developer | NU Manila",
+    "kind": "subtitle",
+    "font": "Batman reference lettering",
+    "size": 12
+  },
+  {
+    "slug": "about-me",
+    "text": "About Me",
+    "kind": "section",
+    "font": "Batman reference lettering",
+    "size": 26
+  },
+  {
+    "slug": "tech-stack",
+    "text": "Tech Stack",
+    "kind": "section",
+    "font": "Batman reference lettering",
+    "size": 26
+  },
+  {
+    "slug": "languages-frameworks",
+    "text": "Languages & Frameworks",
+    "kind": "category",
+    "font": "Batman reference lettering",
+    "size": 18
+  },
+  {
+    "slug": "databases",
+    "text": "Databases",
+    "kind": "category",
+    "font": "Batman reference lettering",
+    "size": 18
+  },
+  {
+    "slug": "development-tools",
+    "text": "Development Tools & Platforms",
+    "kind": "category",
+    "font": "Batman reference lettering",
+    "size": 18
+  },
+  {
+    "slug": "ai-tools",
+    "text": "AI-Powered IDEs & Coding Tools",
+    "kind": "category",
+    "font": "Batman reference lettering",
+    "size": 18
+  },
+  {
+    "slug": "working-on",
+    "text": "What I'm Working On",
+    "kind": "section",
+    "font": "Batman reference lettering",
+    "size": 26
+  },
+  {
+    "slug": "body-6",
+    "text": "Building web and mobile applications",
+    "kind": "body",
+    "font": "Batman reference lettering",
+    "size": 12
+  },
+  {
+    "slug": "body-7",
+    "text": "Designing databases and integrating them into applications",
+    "kind": "body",
+    "font": "Batman reference lettering",
+    "size": 12
+  },
+  {
+    "slug": "body-8",
+    "text": "Improving my debugging skills—one bug at a time",
+    "kind": "body",
+    "font": "Batman reference lettering",
+    "size": 12
+  },
+  {
+    "slug": "about-rain",
+    "text": "I’m Wilhem Bruce Cuevas, a Bachelor of Science in Information Technology, Major in Mobile and Web Applications student, at National University Manila. I enjoy transforming practical ideas into polished web and mobile applications using modern technologies. With every project, I aim to strengthen my skills, solve meaningful problems that can actually help many people, and grow into a professional full-stack developer.",
+    "emphasis": "Wilhem Bruce Cuevas",
+    "kind": "about",
+    "font": "Batman reference lettering",
+    "size": 12,
+    "portrait": "assets/batman-about.png",
+    "portraitLight": "#000000",
+    "portraitDark": "#ffffff",
+    "desktopImageWidth": 280,
+    "desktopColumnGap": 32,
+    "background": "Looping vertical Chinese character rain, clipped behind the stationary Batman silhouette",
+    "rainCharacters": "天地玄黄宇宙洪荒日月盈昃辰宿列张龙风雨山川云海星光夜影流动"
+  }
+]
