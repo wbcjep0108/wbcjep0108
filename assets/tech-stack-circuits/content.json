@@ -56,7 +56,8 @@
     "width": 800,
     "height": 264,
     "font": "Batman reference lettering",
-    "durationSeconds": 8
+    "durationSeconds": 6.2,
+    "iconStyle": "Original smooth SVG artwork and brand favicons"
   },
   {
     "slug": "databases",
@@ -91,7 +92,8 @@
     "width": 800,
     "height": 176,
     "font": "Batman reference lettering",
-    "durationSeconds": 8.7
+    "durationSeconds": 6.7,
+    "iconStyle": "Original smooth SVG artwork and brand favicons"
   },
   {
     "slug": "development-tools",
@@ -138,7 +140,8 @@
     "width": 800,
     "height": 176,
     "font": "Batman reference lettering",
-    "durationSeconds": 9.4
+    "durationSeconds": 7.2,
+    "iconStyle": "Original smooth SVG artwork and brand favicons"
   },
   {
     "slug": "ai-tools",
@@ -161,6 +164,7 @@
     "width": 800,
     "height": 176,
     "font": "Batman reference lettering",
-    "durationSeconds": 10.1
+    "durationSeconds": 7.7,
+    "iconStyle": "Original smooth SVG artwork and brand favicons"
   }
 ]
