@@ -1,4 +1,4 @@
-<h3 align="center">BSIT - MWA Student | Future Full-Stack Developer | NU Manila</h3>
+<h3 align="center">BSIT - MWA Student | Full-Stack Developer | NU Manila</h3>
 
 ---
 
@@ -70,6 +70,6 @@
 
 ## What I'm Working On
 
-- Web + Mobile dev projects  
-- Database-driven apps (PHP, MySQL, Java,PostgreSQL,SSMS)  
-- Debugging everything
+- Building web and mobile applications
+- Designing databases and integrating them into applications
+- Improving my debugging skills—one bug at a time
