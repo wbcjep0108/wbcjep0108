@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/batman.gif" alt="Animated Batman banner" width="85%" />
+  <img src="assets/batman1.gif" alt="Animated Batman banner" width="85%" />
 </p>
 
 <h1 align="center"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/pixel-text/name-mobile-dark.svg"/><source media="(max-width: 600px)" srcset="assets/pixel-text/name-mobile.svg"/><source media="(prefers-color-scheme: dark)" srcset="assets/pixel-text/name-dark.svg"/><img src="assets/pixel-text/name.svg" alt="WILHEM BRUCE CUEVAS"/></picture></h1>
