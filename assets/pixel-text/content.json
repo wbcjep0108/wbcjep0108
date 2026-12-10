@@ -84,7 +84,7 @@
     "size": 12
   },
   {
-    "slug": "about-portrait",
+    "slug": "about-rain",
     "text": "I’m Wilhem Bruce Cuevas, a Bachelor of Science in Information Technology, Major in Mobile and Web Applications student, at National University Manila. I enjoy transforming practical ideas into polished web and mobile applications using modern technologies. With every project, I aim to strengthen my skills, solve meaningful problems that can actually help many people, and grow into a professional full-stack developer.",
     "emphasis": "Wilhem Bruce Cuevas",
     "kind": "about",
@@ -94,6 +94,8 @@
     "portraitLight": "#000000",
     "portraitDark": "#ffffff",
     "desktopImageWidth": 280,
-    "desktopColumnGap": 32
+    "desktopColumnGap": 32,
+    "background": "Looping vertical Chinese character rain, clipped behind the stationary Batman silhouette",
+    "rainCharacters": "天地玄黄宇宙洪荒日月盈昃辰宿列张龙风雨山川云海星光夜影流动"
   }
 ]

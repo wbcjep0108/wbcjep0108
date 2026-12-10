@@ -8,7 +8,7 @@
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pixel-text/about-me-dark.svg"/><img src="assets/pixel-text/about-me.svg" alt="About Me"/></picture></p>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pixel-text/about-portrait-dark.svg"/><img src="assets/pixel-text/about-portrait.svg" alt="I’m Wilhem Bruce Cuevas, a Bachelor of Science in Information Technology, Major in Mobile and Web Applications student, at National University Manila. I enjoy transforming practical ideas into polished web and mobile applications using modern technologies. With every project, I aim to strengthen my skills, solve meaningful problems that can actually help many people, and grow into a professional full-stack developer."/></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pixel-text/about-rain-dark.svg"/><img src="assets/pixel-text/about-rain.svg" alt="I’m Wilhem Bruce Cuevas, a Bachelor of Science in Information Technology, Major in Mobile and Web Applications student, at National University Manila. I enjoy transforming practical ideas into polished web and mobile applications using modern technologies. With every project, I aim to strengthen my skills, solve meaningful problems that can actually help many people, and grow into a professional full-stack developer."/></picture></p>
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pixel-text/tech-stack-dark.svg"/><img src="assets/pixel-text/tech-stack.svg" alt="Tech Stack"/></picture></p>
 
