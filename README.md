@@ -24,10 +24,12 @@
 
 </div>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/batman-text/working-on-dark.svg"/><img src="assets/batman-text/working-on.svg" alt="What I'm Working On"/></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/featured-projects/heading-dark.svg"/><img src="assets/featured-projects/heading.svg" alt="Featured Project"/></picture></p>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/batman-text/body-6-dark.svg"/><img src="assets/batman-text/body-6.svg" alt="Building web and mobile applications"/></picture></p>
+<p><a href="https://journey-to-balance-web.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/featured-projects/journey-to-balance-dark.svg"/><img src="assets/featured-projects/journey-to-balance.svg" alt="Journey to Balance - Full-Stack Developer. A personal finance app for tracking budgets, income, spending and savings goals. Tech stack: Flutter / Dart / Firebase / Cloudflare Workers."/></picture></a></p>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/batman-text/body-7-dark.svg"/><img src="assets/batman-text/body-7.svg" alt="Designing databases and integrating them into applications"/></picture></p>
+<p align="center"><a href="https://journey-to-balance-web.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/featured-projects/live-site-dark.svg"/><img src="assets/featured-projects/live-site.svg" alt="Journey to Balance - Live Site"/></picture></a> <a href="https://github.com/wbcjep0108/Journey-To-Balance"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/featured-projects/source-code-dark.svg"/><img src="assets/featured-projects/source-code.svg" alt="Journey to Balance - Source Code"/></picture></a></p>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/batman-text/body-8-dark.svg"/><img src="assets/batman-text/body-8.svg" alt="Improving my debugging skills—one bug at a time"/></picture></p>
+<p><a href="https://foxee-market.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/featured-projects/foxee-market-dark.svg"/><img src="assets/featured-projects/foxee-market.svg" alt="Foxee Market - Frontend Developer / Team Collaboration. A marketplace connecting local shops with buyers. I contributed to the frontend as part of a team. Tech stack: Next.js / React / TypeScript / Tailwind CSS."/></picture></a></p>
+
+<p align="center"><a href="https://foxee-market.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/featured-projects/live-site-dark.svg"/><img src="assets/featured-projects/live-site.svg" alt="Foxee Market - Live Site"/></picture></a> <a href="https://github.com/hakkai-asf/FoxeeMarket"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/featured-projects/source-code-dark.svg"/><img src="assets/featured-projects/source-code.svg" alt="Foxee Market - Source Code"/></picture></a></p>

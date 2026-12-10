@@ -1,0 +1,24 @@
+[
+  {
+    "slug": "journey-to-balance",
+    "name": "Journey to Balance",
+    "role": "Full-Stack Developer",
+    "description": "A personal finance app for tracking budgets, income, spending and savings goals.",
+    "stack": "Flutter / Dart / Firebase / Cloudflare Workers",
+    "repo": "https://github.com/wbcjep0108/Journey-To-Balance",
+    "site": "https://journey-to-balance-web.vercel.app/",
+    "height": 242,
+    "image": "journey-to-balance.png"
+  },
+  {
+    "slug": "foxee-market",
+    "name": "Foxee Market",
+    "role": "Frontend Developer / Team Collaboration",
+    "description": "A marketplace connecting local shops with buyers. I contributed to the frontend as part of a team.",
+    "stack": "Next.js / React / TypeScript / Tailwind CSS",
+    "repo": "https://github.com/hakkai-asf/FoxeeMarket",
+    "site": "https://foxee-market.vercel.app/",
+    "height": 242,
+    "image": "foxee-market.png"
+  }
+]
