@@ -63,41 +63,6 @@
     "size": 24
   },
   {
-    "slug": "body-1",
-    "text": "In relationship with Jennifer E. Pascual, since January 8, 2025",
-    "kind": "body",
-    "font": "Press Start 2P",
-    "size": 12
-  },
-  {
-    "slug": "body-2",
-    "text": "Currently taking Bachelor of Science in Information Technology with specialization in Mobile & Web Application at National University Manila",
-    "kind": "body",
-    "font": "Press Start 2P",
-    "size": 12
-  },
-  {
-    "slug": "body-3",
-    "text": "NU Wizards Circle",
-    "kind": "body",
-    "font": "Press Start 2P",
-    "size": 12
-  },
-  {
-    "slug": "body-4",
-    "text": "AWS Club Legarda",
-    "kind": "body",
-    "font": "Press Start 2P",
-    "size": 12
-  },
-  {
-    "slug": "body-5",
-    "text": "Aspiring professional web and app developer",
-    "kind": "body",
-    "font": "Press Start 2P",
-    "size": 12
-  },
-  {
     "slug": "body-6",
     "text": "Building web and mobile applications",
     "kind": "body",
@@ -117,5 +82,16 @@
     "kind": "body",
     "font": "Press Start 2P",
     "size": 12
+  },
+  {
+    "slug": "about-profile",
+    "text": "I’m Wilhem Bruce Cuevas, a Bachelor of Science in Information Technology, Major in Mobile and Web Applications student, at National University Manila. I enjoy transforming practical ideas into polished web and mobile applications using modern technologies. With every project, I aim to strengthen my skills, solve meaningful problems that can actually help many people, and grow into a professional full-stack developer.",
+    "emphasis": "Wilhem Bruce Cuevas",
+    "kind": "about",
+    "font": "Press Start 2P",
+    "size": 12,
+    "portrait": "batman-ascii.txt",
+    "portraitLight": "#000000",
+    "portraitDark": "#ffffff"
   }
 ]
