@@ -1,0 +1,121 @@
+[
+  {
+    "slug": "name",
+    "text": "WILHEM BRUCE CUEVAS",
+    "kind": "name",
+    "font": "Press Start 2P",
+    "size": 32
+  },
+  {
+    "slug": "subtitle",
+    "text": "BSIT - MWA Student | Full-Stack Developer | NU Manila",
+    "kind": "subtitle",
+    "font": "Press Start 2P",
+    "size": 12
+  },
+  {
+    "slug": "about-me",
+    "text": "About Me",
+    "kind": "section",
+    "font": "Press Start 2P",
+    "size": 24
+  },
+  {
+    "slug": "tech-stack",
+    "text": "Tech Stack",
+    "kind": "section",
+    "font": "Press Start 2P",
+    "size": 24
+  },
+  {
+    "slug": "languages-frameworks",
+    "text": "Languages & Frameworks",
+    "kind": "category",
+    "font": "Press Start 2P",
+    "size": 16
+  },
+  {
+    "slug": "databases",
+    "text": "Databases",
+    "kind": "category",
+    "font": "Press Start 2P",
+    "size": 16
+  },
+  {
+    "slug": "development-tools",
+    "text": "Development Tools & Platforms",
+    "kind": "category",
+    "font": "Press Start 2P",
+    "size": 16
+  },
+  {
+    "slug": "ai-tools",
+    "text": "AI-Powered IDEs & Coding Tools",
+    "kind": "category",
+    "font": "Press Start 2P",
+    "size": 16
+  },
+  {
+    "slug": "working-on",
+    "text": "What I'm Working On",
+    "kind": "section",
+    "font": "Press Start 2P",
+    "size": 24
+  },
+  {
+    "slug": "body-1",
+    "text": "In relationship with Jennifer E. Pascual, since January 8, 2025",
+    "kind": "body",
+    "font": "Press Start 2P",
+    "size": 12
+  },
+  {
+    "slug": "body-2",
+    "text": "Currently taking Bachelor of Science in Information Technology with specialization in Mobile & Web Application at National University Manila",
+    "kind": "body",
+    "font": "Press Start 2P",
+    "size": 12
+  },
+  {
+    "slug": "body-3",
+    "text": "NU Wizards Circle",
+    "kind": "body",
+    "font": "Press Start 2P",
+    "size": 12
+  },
+  {
+    "slug": "body-4",
+    "text": "AWS Club Legarda",
+    "kind": "body",
+    "font": "Press Start 2P",
+    "size": 12
+  },
+  {
+    "slug": "body-5",
+    "text": "Aspiring professional web and app developer",
+    "kind": "body",
+    "font": "Press Start 2P",
+    "size": 12
+  },
+  {
+    "slug": "body-6",
+    "text": "Building web and mobile applications",
+    "kind": "body",
+    "font": "Press Start 2P",
+    "size": 12
+  },
+  {
+    "slug": "body-7",
+    "text": "Designing databases and integrating them into applications",
+    "kind": "body",
+    "font": "Press Start 2P",
+    "size": 12
+  },
+  {
+    "slug": "body-8",
+    "text": "Improving my debugging skills—one bug at a time",
+    "kind": "body",
+    "font": "Press Start 2P",
+    "size": 12
+  }
+]
