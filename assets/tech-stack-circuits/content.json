@@ -98,7 +98,7 @@
   {
     "slug": "development-tools",
     "title": "Development Tools & Platforms",
-    "columns": 9,
+    "columns": 5,
     "icons": [
       [
         "vs-code",
@@ -135,10 +135,14 @@
       [
         "cloudinary",
         "Cloudinary"
+      ],
+      [
+        "figma",
+        "Figma"
       ]
     ],
     "width": 800,
-    "height": 176,
+    "height": 264,
     "font": "Batman reference lettering",
     "durationSeconds": 7.2,
     "iconStyle": "Original smooth SVG artwork and brand favicons"

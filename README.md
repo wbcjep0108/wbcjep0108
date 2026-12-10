@@ -18,7 +18,7 @@
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech-stack-circuits/databases-smooth-v2-dark.svg"/><img src="assets/tech-stack-circuits/databases-smooth-v2.svg" alt="Databases: MySQL, PostgreSQL, Microsoft SQL Server, MongoDB, Redis, Firebase"/></picture></p>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech-stack-circuits/development-tools-smooth-v2-dark.svg"/><img src="assets/tech-stack-circuits/development-tools-smooth-v2.svg" alt="Development Tools &amp; Platforms: VS Code, IntelliJ IDEA, Android Studio, Git, Vercel, Resend, Brevo, Cloudflare, Cloudinary"/></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech-stack-circuits/development-tools-smooth-v3-dark.svg"/><img src="assets/tech-stack-circuits/development-tools-smooth-v3.svg" alt="Development Tools &amp; Platforms: VS Code, IntelliJ IDEA, Android Studio, Git, Vercel, Resend, Brevo, Cloudflare, Cloudinary, Figma"/></picture></p>
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech-stack-circuits/ai-tools-smooth-v2-dark.svg"/><img src="assets/tech-stack-circuits/ai-tools-smooth-v2.svg" alt="AI-Powered IDEs &amp; Coding Tools: Antigravity, Cursor, Kiro"/></picture></p>
 
