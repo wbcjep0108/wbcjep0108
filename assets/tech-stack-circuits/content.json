@@ -1,0 +1,166 @@
+[
+  {
+    "slug": "languages-frameworks",
+    "title": "Languages & Frameworks",
+    "columns": 6,
+    "icons": [
+      [
+        "html5",
+        "HTML5"
+      ],
+      [
+        "css3",
+        "CSS3"
+      ],
+      [
+        "javascript",
+        "JavaScript"
+      ],
+      [
+        "typescript",
+        "TypeScript"
+      ],
+      [
+        "php",
+        "PHP"
+      ],
+      [
+        "java",
+        "Java"
+      ],
+      [
+        "python",
+        "Python"
+      ],
+      [
+        "dart",
+        "Dart"
+      ],
+      [
+        "react",
+        "React"
+      ],
+      [
+        "node-js",
+        "Node.js"
+      ],
+      [
+        "tailwind-css",
+        "Tailwind CSS"
+      ],
+      [
+        "flutter",
+        "Flutter"
+      ]
+    ],
+    "width": 800,
+    "height": 264,
+    "font": "Batman reference lettering",
+    "durationSeconds": 8
+  },
+  {
+    "slug": "databases",
+    "title": "Databases",
+    "columns": 6,
+    "icons": [
+      [
+        "mysql",
+        "MySQL"
+      ],
+      [
+        "postgresql",
+        "PostgreSQL"
+      ],
+      [
+        "microsoft-sql-server",
+        "Microsoft SQL Server"
+      ],
+      [
+        "mongodb",
+        "MongoDB"
+      ],
+      [
+        "redis",
+        "Redis"
+      ],
+      [
+        "firebase",
+        "Firebase"
+      ]
+    ],
+    "width": 800,
+    "height": 176,
+    "font": "Batman reference lettering",
+    "durationSeconds": 8.7
+  },
+  {
+    "slug": "development-tools",
+    "title": "Development Tools & Platforms",
+    "columns": 9,
+    "icons": [
+      [
+        "vs-code",
+        "VS Code"
+      ],
+      [
+        "intellij-idea",
+        "IntelliJ IDEA"
+      ],
+      [
+        "android-studio",
+        "Android Studio"
+      ],
+      [
+        "git",
+        "Git"
+      ],
+      [
+        "vercel",
+        "Vercel"
+      ],
+      [
+        "resend",
+        "Resend"
+      ],
+      [
+        "brevo",
+        "Brevo"
+      ],
+      [
+        "cloudflare",
+        "Cloudflare"
+      ],
+      [
+        "cloudinary",
+        "Cloudinary"
+      ]
+    ],
+    "width": 800,
+    "height": 176,
+    "font": "Batman reference lettering",
+    "durationSeconds": 9.4
+  },
+  {
+    "slug": "ai-tools",
+    "title": "AI-Powered IDEs & Coding Tools",
+    "columns": 3,
+    "icons": [
+      [
+        "antigravity",
+        "Antigravity"
+      ],
+      [
+        "cursor",
+        "Cursor"
+      ],
+      [
+        "kiro",
+        "Kiro"
+      ]
+    ],
+    "width": 800,
+    "height": 176,
+    "font": "Batman reference lettering",
+    "durationSeconds": 10.1
+  }
+]
