@@ -1,4 +1,4 @@
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/optimized/banner-dark.svg"/><img src="assets/optimized/banner.svg" alt="ASCII Batman logo" width="70%"/></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/optimized/banner-loop-dark.svg"/><img src="assets/optimized/banner-loop.svg" alt="ASCII Batman logo" width="70%"/></picture></p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/batman-text/name-dark.svg"/><img src="assets/batman-text/name.svg" alt="WILHEM BRUCE CUEVAS"/></picture></p>
 
@@ -6,7 +6,7 @@
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/batman-text/about-me-dark.svg"/><img src="assets/batman-text/about-me.svg" alt="About Me"/></picture></p>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/optimized/portrait-dark.svg"/><img src="assets/optimized/portrait.svg" alt="Batman portrait" align="left" width="150" hspace="10"/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/optimized/portrait-loop-dark.svg"/><img src="assets/optimized/portrait-loop.svg" alt="Batman portrait" align="left" width="31%" hspace="10"/></picture>
 
 <p>I’m <strong>Wilhem Bruce Cuevas</strong>, a Bachelor of Science in Information Technology, Major in Mobile and Web Applications student, at National University Manila. I enjoy transforming practical ideas into polished web and mobile applications using modern technologies. With every project, I aim to strengthen my skills, solve meaningful problems that can actually help many people, and grow into a professional full-stack developer.</p>
 
@@ -16,13 +16,13 @@
 
 <div align="center">
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/optimized/languages-frameworks-dark.svg"/><img src="assets/optimized/languages-frameworks.svg" alt="languages frameworks" /></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/optimized/languages-frameworks-loop-dark.svg"/><img src="assets/optimized/languages-frameworks-loop.svg" alt="languages frameworks" /></picture></p>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/optimized/databases-dark.svg"/><img src="assets/optimized/databases.svg" alt="databases" /></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/optimized/databases-loop-dark.svg"/><img src="assets/optimized/databases-loop.svg" alt="databases" /></picture></p>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/optimized/development-tools-dark.svg"/><img src="assets/optimized/development-tools.svg" alt="development tools" /></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/optimized/development-tools-loop-dark.svg"/><img src="assets/optimized/development-tools-loop.svg" alt="development tools" /></picture></p>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/optimized/ai-tools-dark.svg"/><img src="assets/optimized/ai-tools.svg" alt="ai tools" /></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/optimized/ai-tools-loop-dark.svg"/><img src="assets/optimized/ai-tools-loop.svg" alt="ai tools" /></picture></p>
 
 </div>
 
@@ -38,7 +38,7 @@
 <p><a href="https://journey-to-balance-web.vercel.app/">Live Site ↗</a></p>
 <br clear="both"/>
 </td></tr>
-<tr><td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/optimized/accent-dark.svg"/><img src="assets/optimized/accent.svg" alt="Circuit accent" /></picture></td></tr>
+<tr><td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/optimized/accent-loop-dark.svg"/><img src="assets/optimized/accent-loop.svg" alt="Circuit accent" /></picture></td></tr>
 </table>
 
 <table>
@@ -51,5 +51,5 @@
 <p><a href="https://foxee-market.vercel.app/">Live Site ↗</a></p>
 <br clear="both"/>
 </td></tr>
-<tr><td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/optimized/accent-dark.svg"/><img src="assets/optimized/accent.svg" alt="Circuit accent" /></picture></td></tr>
+<tr><td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/optimized/accent-loop-dark.svg"/><img src="assets/optimized/accent-loop.svg" alt="Circuit accent" /></picture></td></tr>
 </table>

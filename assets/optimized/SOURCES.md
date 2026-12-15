@@ -1,5 +1,9 @@
-# Lightweight profile assets
+# Lightweight looping profile assets
 
-The original supplied artwork and project credits are preserved. Body text, role credits, descriptions and live-site links use native GitHub HTML text. Batman-reference lettering is retained only for headings. ASCII banner pixels are rasterized once from the existing SVG and use one short opacity animation. The portrait uses six short-lived Chinese streams, eight existing Noto Sans SC glyph outlines and a compressed bitmap. Circuit panels use one bounded signal each. Decorative animations stop within 16 seconds; reduced-motion rules provide static artwork where that media preference is exposed. No scripts, external font requests or timers are loaded for visitors.
+The active -loop assets preserve continuous animation. The full-density twenty-column Chinese rain is cached into two PNG textures and moved as two image layers instead of hundreds of separate glyph elements. The original portrait clipping and supplied artwork are preserved. The desktop portrait is approximately its previous 280 px size and scales down on narrow screens.
 
-Font/artwork sources and licenses remain in ../batman-text/FONT-SOURCE.md, ../batman-text/NotoSansSC-OFL.txt, ../batman-logo/SOURCES.md and ../pixel-icons/SOURCES.md. PERFORMANCE.json counts unique light-theme referenced assets, including embedded images, excluding GitHub page assets and HTTP compression. It does not claim a universal frame-rate guarantee.
+The ASCII banner uses one cached bitmap and a simple opacity loop. Each circuit panel uses one moving signal rather than two. Native paragraphs remain regular-weight, selectable and responsive. GitHub controls their font size and removes custom font-size overrides.
+
+LOOPING-PERFORMANCE.json measures the current unique light-theme referenced assets, including embedded images, excluding GitHub page resources and HTTP compression. PERFORMANCE.json describes the earlier finite-motion version and is historical. These measurements do not promise a universal frame rate. Reduced-motion CSS rules are retained in the SVGs.
+
+Font and artwork sources and licenses remain in ../batman-text/FONT-SOURCE.md, ../batman-text/NotoSansSC-OFL.txt, ../batman-logo/SOURCES.md and ../pixel-icons/SOURCES.md.
