@@ -1,31 +1,55 @@
-<p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/batman-logo/batman-ascii-dark.svg"/><img src="assets/batman-logo/batman-ascii.svg" alt="Animated ASCII Batman logo" width="70%"/></picture>
-</p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/optimized/banner-dark.svg"/><img src="assets/optimized/banner.svg" alt="ASCII Batman logo" width="70%"/></picture></p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/batman-text/name-dark.svg"/><img src="assets/batman-text/name.svg" alt="WILHEM BRUCE CUEVAS"/></picture></p>
-<h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/batman-text/subtitle-dark.svg"/><img src="assets/batman-text/subtitle.svg" alt="BSIT - MWA Student | Full-Stack Developer | NU Manila"/></picture></h3>
 
+<p align="center">BSIT - MWA Student | Full-Stack Developer | NU Manila</p>
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/batman-text/about-me-dark.svg"/><img src="assets/batman-text/about-me.svg" alt="About Me"/></picture></p>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/batman-text/about-rain-dark.svg"/><img src="assets/batman-text/about-rain.svg" alt="I’m Wilhem Bruce Cuevas, a Bachelor of Science in Information Technology, Major in Mobile and Web Applications student, at National University Manila. I enjoy transforming practical ideas into polished web and mobile applications using modern technologies. With every project, I aim to strengthen my skills, solve meaningful problems that can actually help many people, and grow into a professional full-stack developer."/></picture></p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/optimized/portrait-dark.svg"/><img src="assets/optimized/portrait.svg" alt="Batman portrait" align="left" width="150" hspace="10"/></picture>
+
+<p>I’m <strong>Wilhem Bruce Cuevas</strong>, a Bachelor of Science in Information Technology, Major in Mobile and Web Applications student, at National University Manila. I enjoy transforming practical ideas into polished web and mobile applications using modern technologies. With every project, I aim to strengthen my skills, solve meaningful problems that can actually help many people, and grow into a professional full-stack developer.</p>
+
+<br clear="both"/>
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/batman-text/tech-stack-dark.svg"/><img src="assets/batman-text/tech-stack.svg" alt="Tech Stack"/></picture></p>
 
 <div align="center">
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech-stack-circuits/languages-frameworks-smooth-v2-dark.svg"/><img src="assets/tech-stack-circuits/languages-frameworks-smooth-v2.svg" alt="Languages &amp; Frameworks: HTML5, CSS3, JavaScript, TypeScript, PHP, Java, Python, Dart, React, Node.js, Tailwind CSS, Flutter"/></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/optimized/languages-frameworks-dark.svg"/><img src="assets/optimized/languages-frameworks.svg" alt="languages frameworks" /></picture></p>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech-stack-circuits/databases-smooth-v2-dark.svg"/><img src="assets/tech-stack-circuits/databases-smooth-v2.svg" alt="Databases: MySQL, PostgreSQL, Microsoft SQL Server, MongoDB, Redis, Firebase"/></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/optimized/databases-dark.svg"/><img src="assets/optimized/databases.svg" alt="databases" /></picture></p>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech-stack-circuits/development-tools-smooth-v3-dark.svg"/><img src="assets/tech-stack-circuits/development-tools-smooth-v3.svg" alt="Development Tools &amp; Platforms: VS Code, IntelliJ IDEA, Android Studio, Git, Vercel, Resend, Brevo, Cloudflare, Cloudinary, Figma"/></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/optimized/development-tools-dark.svg"/><img src="assets/optimized/development-tools.svg" alt="development tools" /></picture></p>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech-stack-circuits/ai-tools-smooth-v2-dark.svg"/><img src="assets/tech-stack-circuits/ai-tools-smooth-v2.svg" alt="AI-Powered IDEs &amp; Coding Tools: Antigravity, Cursor, Kiro"/></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/optimized/ai-tools-dark.svg"/><img src="assets/optimized/ai-tools.svg" alt="ai tools" /></picture></p>
 
 </div>
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/featured-projects/heading-dark.svg"/><img src="assets/featured-projects/heading.svg" alt="Featured Project"/></picture></p>
 
-<p><a href="https://journey-to-balance-web.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/featured-projects/journey-to-balance-circuit-dark.svg"/><img src="assets/featured-projects/journey-to-balance-circuit.svg" alt="Journey to Balance - Full-Stack Developer. A personal finance app for tracking budgets, income, spending and savings goals. Tech stack: Flutter / Dart / Firebase / Cloudflare Workers. Live Site."/></picture></a></p>
+<table>
+<tr><td>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/optimized/journey-to-balance-title-dark.svg"/><img src="assets/optimized/journey-to-balance-title.svg" alt="Journey to Balance" /></picture></p>
+<a href="https://journey-to-balance-web.vercel.app/"><img src="assets/optimized/journey-to-balance.webp" alt="Journey to Balance logo" align="right" width="96" hspace="8"/></a>
+<p>Full-Stack Developer</p>
+<p>A personal finance app for tracking budgets, income, spending and savings goals.</p>
+<p>Flutter / Dart / Firebase / Cloudflare Workers</p>
+<p><a href="https://journey-to-balance-web.vercel.app/">Live Site ↗</a></p>
+<br clear="both"/>
+</td></tr>
+<tr><td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/optimized/accent-dark.svg"/><img src="assets/optimized/accent.svg" alt="Circuit accent" /></picture></td></tr>
+</table>
 
-<p><a href="https://foxee-market.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/featured-projects/foxee-market-circuit-dark.svg"/><img src="assets/featured-projects/foxee-market-circuit.svg" alt="Foxee Market - Frontend Developer / Syncra Collaboration. A marketplace connecting local shops with buyers. I contributed to the frontend as part of Syncra. Tech stack: Next.js / React / TypeScript / Tailwind CSS. Live Site."/></picture></a></p>
+<table>
+<tr><td>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/optimized/foxee-market-title-dark.svg"/><img src="assets/optimized/foxee-market-title.svg" alt="Foxee Market" /></picture></p>
+<a href="https://foxee-market.vercel.app/"><img src="assets/optimized/foxee-market.webp" alt="Foxee Market logo" align="right" width="96" hspace="8"/></a>
+<p>Frontend Developer / Syncra Collaboration</p>
+<p>A marketplace connecting local shops with buyers. I contributed to the frontend as part of Syncra.</p>
+<p>Next.js / React / TypeScript / Tailwind CSS</p>
+<p><a href="https://foxee-market.vercel.app/">Live Site ↗</a></p>
+<br clear="both"/>
+</td></tr>
+<tr><td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/optimized/accent-dark.svg"/><img src="assets/optimized/accent.svg" alt="Circuit accent" /></picture></td></tr>
+</table>

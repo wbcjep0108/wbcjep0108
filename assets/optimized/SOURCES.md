@@ -1,0 +1,5 @@
+# Lightweight profile assets
+
+The original supplied artwork and project credits are preserved. Body text, role credits, descriptions and live-site links use native GitHub HTML text. Batman-reference lettering is retained only for headings. ASCII banner pixels are rasterized once from the existing SVG and use one short opacity animation. The portrait uses six short-lived Chinese streams, eight existing Noto Sans SC glyph outlines and a compressed bitmap. Circuit panels use one bounded signal each. Decorative animations stop within 16 seconds; reduced-motion rules provide static artwork where that media preference is exposed. No scripts, external font requests or timers are loaded for visitors.
+
+Font/artwork sources and licenses remain in ../batman-text/FONT-SOURCE.md, ../batman-text/NotoSansSC-OFL.txt, ../batman-logo/SOURCES.md and ../pixel-icons/SOURCES.md. PERFORMANCE.json counts unique light-theme referenced assets, including embedded images, excluding GitHub page assets and HTTP compression. It does not claim a universal frame-rate guarantee.

@@ -1,0 +1,16 @@
+{
+  "before": {
+    "selectedLightAssetBytes": 1334956,
+    "animationElements": 40,
+    "svgNodes": 6121,
+    "imageAssets": 13
+  },
+  "after": {
+    "selectedLightAssetBytes": 200809,
+    "animationElements": 12,
+    "svgNodes": 297,
+    "imageAssets": 15
+  },
+  "transferReductionPercent": 85,
+  "maxDecorativeMotionSeconds": 16
+}
