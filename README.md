@@ -11,6 +11,7 @@
 <p>I’m <strong>Wilhem Bruce Cuevas</strong>, a Bachelor of Science in Information Technology, Major in Mobile and Web Applications student, at National University Manila. I enjoy transforming practical ideas into polished web and mobile applications using modern technologies. With every project, I aim to strengthen my skills, solve meaningful problems that can actually help many people, and grow into a professional full-stack developer.</p>
 
 <br clear="both"/>
+<br/>
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/batman-text/tech-stack-dark.svg"/><img src="assets/batman-text/tech-stack.svg" alt="Tech Stack"/></picture></p>
 
