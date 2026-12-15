@@ -7,3 +7,5 @@ The ASCII banner uses one cached bitmap and a simple opacity loop. Each circuit 
 LOOPING-PERFORMANCE.json measures the current unique light-theme referenced assets, including embedded images, excluding GitHub page resources and HTTP compression. PERFORMANCE.json describes the earlier finite-motion version and is historical. These measurements do not promise a universal frame rate. Reduced-motion CSS rules are retained in the SVGs.
 
 Font and artwork sources and licenses remain in ../batman-text/FONT-SOURCE.md, ../batman-text/NotoSansSC-OFL.txt, ../batman-logo/SOURCES.md and ../pixel-icons/SOURCES.md.
+
+Featured projects are centered with 128 px logos. The Live Site image label uses black in light mode and white in dark mode. The source includes standard new-tab attributes, but GitHub removes target and rel settings during README sanitization; it cannot enforce a new tab. Native body text inherits GitHub theme colors.

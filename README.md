@@ -27,30 +27,28 @@
 
 </div>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/featured-projects/heading-dark.svg"/><img src="assets/featured-projects/heading.svg" alt="Featured Project"/></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/featured-projects/heading-dark.svg"/><img src="assets/featured-projects/heading.svg" alt="Featured Project"/></picture></p>
 
-<table>
-<tr><td>
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/optimized/journey-to-balance-title-dark.svg"/><img src="assets/optimized/journey-to-balance-title.svg" alt="Journey to Balance" /></picture></p>
-<a href="https://journey-to-balance-web.vercel.app/"><img src="assets/optimized/journey-to-balance.webp" alt="Journey to Balance logo" align="right" width="96" hspace="8"/></a>
-<p>Full-Stack Developer</p>
-<p>A personal finance app for tracking budgets, income, spending and savings goals.</p>
-<p>Flutter / Dart / Firebase / Cloudflare Workers</p>
-<p><a href="https://journey-to-balance-web.vercel.app/">Live Site ↗</a></p>
-<br clear="both"/>
+<table align="center">
+<tr><td align="center">
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/optimized/journey-to-balance-title-dark.svg"/><img src="assets/optimized/journey-to-balance-title.svg" alt="Journey to Balance"/></picture></p>
+<p align="center"><a href="https://journey-to-balance-web.vercel.app/" target="_blank" rel="noopener noreferrer"><img src="assets/optimized/journey-to-balance.webp" alt="Journey to Balance logo" width="128"/></a></p>
+<p align="center">Full-Stack Developer</p>
+<p align="center">A personal finance app for tracking budgets, income, spending and savings goals.</p>
+<p align="center">Flutter / Dart / Firebase / Cloudflare Workers</p>
+<p align="center"><a href="https://journey-to-balance-web.vercel.app/" target="_blank" rel="noopener noreferrer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/optimized/live-site-label-dark.svg"/><img src="assets/optimized/live-site-label.svg" alt="Journey to Balance - Live Site ↗"/></picture></a></p>
 </td></tr>
-<tr><td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/optimized/accent-loop-dark.svg"/><img src="assets/optimized/accent-loop.svg" alt="Circuit accent" /></picture></td></tr>
+<tr><td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/optimized/accent-loop-dark.svg"/><img src="assets/optimized/accent-loop.svg" alt="Animated circuit accent"/></picture></td></tr>
 </table>
 
-<table>
-<tr><td>
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/optimized/foxee-market-title-dark.svg"/><img src="assets/optimized/foxee-market-title.svg" alt="Foxee Market" /></picture></p>
-<a href="https://foxee-market.vercel.app/"><img src="assets/optimized/foxee-market.webp" alt="Foxee Market logo" align="right" width="96" hspace="8"/></a>
-<p>Frontend Developer / Syncra Collaboration</p>
-<p>A marketplace connecting local shops with buyers. I contributed to the frontend as part of Syncra.</p>
-<p>Next.js / React / TypeScript / Tailwind CSS</p>
-<p><a href="https://foxee-market.vercel.app/">Live Site ↗</a></p>
-<br clear="both"/>
+<table align="center">
+<tr><td align="center">
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/optimized/foxee-market-title-dark.svg"/><img src="assets/optimized/foxee-market-title.svg" alt="Foxee Market"/></picture></p>
+<p align="center"><a href="https://foxee-market.vercel.app/" target="_blank" rel="noopener noreferrer"><img src="assets/optimized/foxee-market.webp" alt="Foxee Market logo" width="128"/></a></p>
+<p align="center">Frontend Developer / Syncra Collaboration</p>
+<p align="center">A marketplace connecting local shops with buyers. I contributed to the frontend as part of Syncra.</p>
+<p align="center">Next.js / React / TypeScript / Tailwind CSS</p>
+<p align="center"><a href="https://foxee-market.vercel.app/" target="_blank" rel="noopener noreferrer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/optimized/live-site-label-dark.svg"/><img src="assets/optimized/live-site-label.svg" alt="Foxee Market - Live Site ↗"/></picture></a></p>
 </td></tr>
-<tr><td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/optimized/accent-loop-dark.svg"/><img src="assets/optimized/accent-loop.svg" alt="Circuit accent" /></picture></td></tr>
+<tr><td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/optimized/accent-loop-dark.svg"/><img src="assets/optimized/accent-loop.svg" alt="Animated circuit accent"/></picture></td></tr>
 </table>
